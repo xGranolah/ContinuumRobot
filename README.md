@@ -2,7 +2,6 @@
 
 Zaawansowany system sterowania robotem continuum wykorzystujący sieci neuronowe do rozwiązywania odwrotnej kinematyki, wraz z systemem wizyjnym opartym na ArUco i filtrem Kalmana.
 
-![Robot w działaniu](img/dzialanie_robota.mp4)
 
 <p align="center">
   <img src="img/model_CAD.png" alt="Model CAD robota" width="45%">
