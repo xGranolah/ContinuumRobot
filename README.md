@@ -41,7 +41,7 @@ System sterowania robotem continuum składającym się z:
 ### Robot
 - 3 segmenty continuum
 - 6 silników krokowych (po 2 na segment)
-- Sterowanie przez ESP32 z komunikacją WebSocket
+- Sterowanie przez ESP32-S3 z komunikacją WebSocket
 - Zakres pracy: ~250mm w osi Z, ~150mm w osiach X/Y
 
 ### Model sieci neuronowej
@@ -98,7 +98,7 @@ pip install opencv-contrib-python numpy pandas matplotlib seaborn scikit-learn w
 3. Skonfiguruj parametry w `Config`:
 ```python
 # W data_collector.py lub testModel.py
-ROBOT_IP = "192.168.1.168"  # IP twojego ESP32
+ROBOT_IP = "192.168.1.168"  # IP twojego ESP32-S3
 CAMERA_URL = 0              # 0 dla USB, URL dla DroidCam
 ```
 
@@ -119,7 +119,7 @@ ContinuumRobot/
 │   ├── robot_testing.py         # Testy dokładności i powtarzalności
 │   └── visualization_system.py  # System wizualizacji wyników
 ├── Robot Model/                 # Model CAD robota
-├── src/                         # Kod ESP32 (Arduino/PlatformIO)
+├── src/                         # Kod ESP32-S3 (Arduino/PlatformIO)
 └── README.md
 ```
 
@@ -388,7 +388,7 @@ MAE: 1.2 mm
 Sprawdź:
 - Czy robot jest podłączony do sieci WiFi
 - Czy IP w konfiguracji jest poprawne
-- Czy serwer WebSocket działa na ESP32
+- Czy serwer WebSocket działa na ESP32-S3
 
 ### Problem: Niska dokładność
 Sprawdź:
@@ -415,13 +415,9 @@ vision.set_kalman_parameters(
 
 ## Autorzy
 
-Projekt dyplomowy - System sterowania robotem continuum
 
 Projekt bazuje na pracy: [Continuum Robot by VisakanMathy](https://github.com/VisakanMathy/Continuum-Robot)
 
-## Licencja
-
-MIT License
 
 ## Cytowanie
 
@@ -438,4 +434,8 @@ Jeśli używasz tego kodu w swoich badaniach, proszę cytować:
 
 ## Kontakt
 
-W razie pytań lub problemów, otwórz issue na GitHubie.
+W razie pytań lub problemów, otwórz issue na GitHubie, lub napisz na discordzie: xgranolah
+
+## Licencja
+
+MIT License
