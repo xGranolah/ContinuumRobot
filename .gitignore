@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# PyTorch Models
+*.pth
+*.pt
+trained_models/
+
+# Data files
+*.csv
+*.npy
+*.pkl
+*.pickle
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Camera calibration (opcjonalnie - możesz usunąć jeśli chcesz uploadować)
+droidcam_*.npy
+
+# Wykresy i wyniki (duże pliki)
+wykresy_praca/
+test_results/
+
+# Converter scripts (tymczasowe)
+convert_video_to_gif.py
+convert_video_to_gif_simple.py
