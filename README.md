@@ -1,6 +1,6 @@
 # Continuum Robot - Neural Network Control System
 
-Zaawansowany system sterowania robotem continuum wykorzystujący sieci neuronowe do rozwiązywania odwrotnej kinematyki, wraz z systemem wizyjnym opartym na ArUco i filtrem Kalmana.
+System sterowania robotem continuum wykorzystujący sieci neuronowe do rozwiązywania kinematyki odwrotnej, wraz z systemem wizyjnym opartym na ArUco i filtrem Kalmana.
 
 
 <p align="center">
