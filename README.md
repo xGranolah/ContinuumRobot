@@ -24,12 +24,9 @@ System sterowania robotem continuum wykorzystujący sieci neuronowe do rozwiązy
 ## Opis projektu
 
 System sterowania robotem continuum składającym się z:
-- **Sieci neuronowej** do rozwiązywania odwrotnej kinematyki (6 stopni swobody)
-- **Systemu wizyjnego** opartego na markerach ArUco z tablicą ChArUco
-- **Filtra Kalmana 3D** do wygładzania pomiarów pozycji
 - **Automatycznego systemu zbierania danych** treningowych
-- **Kompleksowego systemu testowania** dokładności, powtarzalności i histerezy
-- **Systemu wizualizacji** wyników gotowych do publikacji naukowych
+- **Sieci neuronowej** do rozwiązywania odwrotnej kinematyki
+- **Systemu wizyjnego** opartego na markerach ArUco z tablicą ChArUco
 
 ## Architektura systemu
 
@@ -57,13 +54,14 @@ System sterowania robotem continuum składającym się z:
 - Tablica ChArUco: 5x7 kwadratów (35mm x 35mm)
 - Marker końcówki: ArUco 6x6 (ID=50, 20mm x 20mm)
 - Filtr Kalmana: 6 stanów (pozycja + prędkość)
-- Dokładność pomiaru: <1mm (std)
 
 ## Wymagania
 
 ### Sprzętowe
 - Robot continuum z 6 silnikami krokowymi
-- ESP32-S3 z serwerem WebSocket
+- ESP32-S3
+- CNC-SHIELD
+- TMC2209
 - Kamera USB lub DroidCam (min 1920x1080)
 - Tablica ChArUco i marker ArUco (do wydrukowania)
 
@@ -114,7 +112,7 @@ ContinuumRobot/
 │   ├── IKTraining.py            # Trening sieci neuronowej
 │   ├── testModel.py             # Główny system sterowania z WebSocket
 │   ├── data_collector.py        # Automatyczne zbieranie danych
-│   ├── kalman_filter_vision.py  # Filtr Kalmana 3D
+│   ├── kalman_filter_vision.py  # Filtr Kalmana
 │   ├── fast_kalman_vision.py    # Zoptymalizowana wersja filtra
 │   ├── robot_testing.py         # Testy dokładności i powtarzalności
 │   └── visualization_system.py  # System wizualizacji wyników
@@ -417,20 +415,6 @@ vision.set_kalman_parameters(
 
 
 Projekt bazuje na pracy: [Continuum Robot by VisakanMathy](https://github.com/VisakanMathy/Continuum-Robot)
-
-
-## Cytowanie
-
-Jeśli używasz tego kodu w swoich badaniach, proszę cytować:
-```bibtex
-@misc{continuum_robot_2025,
-  title={Neural Network-Based Control System for Continuum Robot},
-  author={xGranolah},
-  year={2025},
-  publisher={GitHub},
-  url={https://github.com/xGranolah/ContinuumRobot}
-}
-```
 
 ## Kontakt
 
