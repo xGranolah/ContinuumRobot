@@ -39,8 +39,8 @@ System sterowania robotem continuum składającym się z:
 </p>
 
 ### Robot
-- 3 segmenty continuum
-- 6 silników krokowych (po 2 na segment)
+- 2 segmenty continuum
+- 6 silników krokowych (po 3 na segment)
 - Sterowanie przez ESP32-S3 z komunikacją WebSocket
 - Zakres pracy: ~250mm w osi Z, ~150mm w osiach X/Y
 
