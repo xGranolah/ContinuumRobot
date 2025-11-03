@@ -306,7 +306,7 @@ suite.test_drift(
 
 ## Wizualizacja wyników
 
-### System wizualizacji naukowych
+### System wizualizacji
 ```python
 from visualization_system import ScientificVisualizationSystem
 
